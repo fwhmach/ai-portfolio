@@ -223,3 +223,5 @@ __marimo__/
 .streamlit/secrets.toml
 
 01-factsheet-summariser/samples/*.pdf
+
+.DS_Store
