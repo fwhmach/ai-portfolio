@@ -1,0 +1,36 @@
+{
+  "fund_name": "Arrowstreet Global Equity Fund",
+  "manager": "Arrowstreet Capital, Limited Partnership",
+  "apir_code": "MAQ0464AU",
+  "asset_class": "Global equity",
+  "investment_objective": "Achieve a long-term total return before fees and expenses that exceeds the benchmark.",
+  "benchmark": "MSCI All Country World ex Australia Index, in Australian dollars unhedged with net dividends reinvested",
+  "inception_date": "2006-12-18",
+  "as_at_date": "2026-10-31",
+  "fum_aud_m": 12282.3,
+  "management_fee_pct": 1.28,
+  "performance_fee": null,
+  "returns_pct": {
+    "1y": 13.64,
+    "3y_pa": 21.48,
+    "5y_pa": 15.55,
+    "since_inception_pa": 11.08
+  },
+  "top_holdings": [
+    "Microsoft Corp (6.08%)",
+    "Amazon.Com Inc (3.21%)",
+    "Apple Inc (2.84%)",
+    "Alphabet Inc (2.79%)",
+    "Nvidia Corp (2.67%)",
+    "ASML Holding NV (2.28%)",
+    "Mastercard Inc (2.24%)",
+    "Medtronic PLC (1.94%)",
+    "Equinor Asa (1.78%)",
+    "Kioxia Hldgs Corp (1.58%)"
+  ],
+  "key_risks": [
+    "Possible delays in repayment and loss of income and principal invested",
+    "Returns, investment performance and repayment of capital are not guaranteed"
+  ],
+  "analyst_summary": "Arrowstreet uses a quantitative, benchmark-aware approach that takes overweight and underweight positions across countries, sectors and stocks. The fund returned 13.64% net over the year to 31 October 2026, compared with 4.50% for its benchmark. All returns shown are net of fees and expenses."
+}
