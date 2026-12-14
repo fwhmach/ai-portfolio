@@ -1,0 +1,12 @@
+Score every headline below for a daily market brief.
+
+For each id return:
+- category: the closest category.
+- market_impact: integer 1 (noise) to 5 (moves markets broadly).
+- au_relevance: integer 1 (no link to Australian investors) to 5 (direct impact on the AUD, ASX, RBA or Australian bonds).
+- reason: one short sentence explaining the scores, based only on the headline and summary.
+
+Return exactly one score per id. Do not skip any.
+
+Headlines (JSON):
+$headlines

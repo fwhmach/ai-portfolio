@@ -1,0 +1,20 @@
+Write the market brief for $date (Melbourne time).
+
+The headlines below are already ranked. Keep that order. Use them all and nothing else.
+If two headlines cover the same event, merge them into one item and cite both sources.
+
+Format (Markdown):
+# Market Brief: $date
+One-line overview, max 25 words.
+
+## Top stories
+For each headline, a numbered item:
+**Title** (Source, category)
+Two sentences: what happened, and why it matters for Australian portfolios.
+[Read more](link)
+
+## Watch list
+Up to 3 bullets on what to follow up, only if the headlines support it. Otherwise omit this section.
+
+Ranked headlines (JSON):
+$headlines
