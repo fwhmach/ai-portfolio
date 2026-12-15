@@ -225,3 +225,7 @@ __marimo__/
 01-factsheet-summariser/samples/*.pdf
 
 .DS_Store
+
+# Project 03
+chroma_db/
+03-fund-rag/data/
