@@ -1,0 +1,19 @@
+question,source,expected_page
+What are the management fees and costs of the Arrowstreet Global Equity Fund?,arrowstreet.pdf,6
+Does the Arrowstreet Global Equity Fund charge a performance fee?,arrowstreet.pdf,6
+What is the minimum initial investment for the Arrowstreet fund?,arrowstreet.pdf,2
+How often does the Arrowstreet fund pay distributions?,arrowstreet.pdf,3
+What is the Arrowstreet fund's benchmark?,arrowstreet.pdf,4
+What investment signals does Arrowstreet's model use?,arrowstreet_ib.pdf,12
+Which companies does the Arrowstreet Global Equity Fund exclude?,arrowstreet_ib.pdf,19
+What are the management fees and costs of the Daintree Core Income Trust?,daintree.pdf,6
+What is the buy/sell spread for the Daintree Core Income Trust?,daintree.pdf,6
+What is the minimum initial investment for the Daintree Core Income Trust?,daintree.pdf,2
+How does Daintree manage interest rate risk?,daintree.pdf,4
+Who is the custodian of the Daintree trusts?,daintree_aib.pdf,3
+When is a Daintree trust considered illiquid?,daintree_aib.pdf,5
+What are the management fees and costs of the Vanguard Australian Shares Index ETF?,vanguard_australia.pdf,17
+How often does the Vanguard Australian Shares Index ETF pay distributions?,vanguard_australia.pdf,16
+What index does the Vanguard Australian Shares Index ETF track?,vanguard_australia.pdf,3
+Who is the custodian of the Vanguard Australian Shares ETFs?,vanguard_australia.pdf,31
+What are the management fees and costs of the Vanguard Australian Shares High Yield ETF?,vanguard_australia.pdf,18

@@ -1,0 +1,132 @@
+=== What are the management fees and costs of the Arrowstreet Global Equity Fund?
+tokens in/out: 3742/412
+
+The Arrowstreet Global Equity Fund’s management fees and costs are 1.280% per annum. This comprises a management fee of 1.280% per annum and fund expenses and indirect costs of 0.000% per annum, each calculated on the Fund’s net asset value [1].
+
+The management fee accrues daily and is payable monthly in arrears. It is deducted from the Fund’s assets and reflected in its unit price [1]. Fund expenses and indirect costs are based on historical costs and may vary [3].
+
+Sources:
+  arrowstreet.pdf p.6  "1.280% pa comprising: Management fee1 – 1.280% pa of the net asset value of the Fund"  [OK]
+  arrowstreet.pdf p.6  "Fund expenses and indirect costs2,3 – 0.000% pa of the net asset value of the Fund"  [OK]
+  arrowstreet.pdf p.6  "Accrues daily and is payable monthly, in arrears, generally within 30 days of the end of the month."  [OK]
+  arrowstreet.pdf p.6  "Deducted from the Fund’s assets and reflected in the Fund’s unit price."  [OK]
+  arrowstreet.pdf p.6  "Based on historical fees and costs. Past fees and costs may not be a reliable indicator of future fees and costs."  [OK]
+=== Does the Arrowstreet Global Equity Fund charge a performance fee?
+tokens in/out: 3902/81
+
+No. The Arrowstreet Global Equity Fund’s PDS says performance fees are not applicable to the Fund or its underlying funds. [1]
+
+Sources:
+  arrowstreet.pdf p.6  "Performance fees Amounts deducted from your investment in relation to the performance of the product Fund – Not applicable Underlying funds – Not applicable"  [OK]
+=== What is the minimum initial investment for the Arrowstreet fund?
+tokens in/out: 4064/142
+
+The excerpts do not specify the minimum initial investment for the Arrowstreet Global Equity Fund.
+(Not found in the retrieved excerpts.)
+
+Sources:
+=== How often does the Arrowstreet fund pay distributions?
+tokens in/out: 4074/60
+
+The Arrowstreet Global Equity Fund generally seeks to pay distributions semi-annually (twice a year).
+
+Sources:
+  arrowstreet.pdf p.3  "We will generally seek to make distributions to investors semi-annually."  [OK]
+=== What is the Arrowstreet fund's benchmark?
+tokens in/out: 4065/84
+
+The Arrowstreet Global Equity Fund’s benchmark is the MSCI All Country World ex Australia Index, in Australian dollars unhedged with net dividends reinvested. [1]
+
+Sources:
+  arrowstreet.pdf p.5  "Benchmark MSCI All Country World ex Australia Index, in $A unhedged with net dividends reinvested"  [OK]
+=== What investment signals does Arrowstreet's model use?
+tokens in/out: 3984/536
+
+Arrowstreet’s model uses six types of investment signal, which may be measured directly or indirectly [2]:
+
+- **Valuation:** identifies stocks that are undervalued or overvalued relative to fundamentals [2].
+- **Momentum:** identifies stocks expected to outperform because of the slow reflection of information and speculative investor behaviour [2].
+- **Quality:** identifies stocks with low risk, sustainable growth and high profitability [2].
+- **Catalysts:** indicate near-term stock price changes based on news rather than price movements [2].
+- **Extreme sentiment:** measures sentiment and complements momentum and catalyst signals [2].
+- **High frequency:** identifies short-term opportunities and helps time longer-term trades [2].
+
+Sources:
+  arrowstreet_ib.pdf p.12  "A summary of each type of signal, which may be measured on a direct or indirect basis, is as follows:"  [OK]
+  arrowstreet_ib.pdf p.12  "Valuation: Used to identify stocks that are either undervalued or overvalued relative to fundamentals."  [OK]
+  arrowstreet_ib.pdf p.12  "Momentum: Used to identify stocks expected to outperform based on the slow reflection of information and speculative investor behaviour."  [OK]
+  arrowstreet_ib.pdf p.12  "Quality: Used to identify stocks with low risk, sustainable growth and high profitability."  [OK]
+  arrowstreet_ib.pdf p.12  "Catalysts: Indicate near-term changes in stock prices, reflecting the news rather than considering price movement information."  [OK]
+  arrowstreet_ib.pdf p.12  "Extreme sentiment: Used to measure the level of sentiment, these signals are complement of momentum and catalysts."  [OK]
+  arrowstreet_ib.pdf p.12  "High frequency: Help to identify short-term opportunities and are useful in timing longer-term trades driven by more persistent signals."  [OK]
+=== Which companies does the Arrowstreet Global Equity Fund exclude?
+tokens in/out: 3977/541
+
+The Arrowstreet Global Equity Fund excludes direct investments in:
+
+- Companies classified by GICS® in the tobacco industry, defined as manufacturers of cigarettes and other tobacco products [4].
+- Companies classified by MSCI as controversial weapons securities. These include companies involved in specified cluster munitions, landmines, biological or chemical weapons, nuclear weapons, and depleted uranium weapons, ammunition or armour. The classification also includes certain ownership relationships [4].
+
+The Fund may have incidental or unintended indirect exposure to excluded companies. It may also invest in tobacco-related companies that are not classified as manufacturers under GICS®, such as distributors or retailers [5].
+
+Sources:
+  arrowstreet_ib.pdf p.19  "The Arrowstreet Global Equity Fund and the Arrowstreet Global Small Companies Fund do not invest directly in companies that:"  [OK]
+  arrowstreet_ib.pdf p.19  "defined as manufacturers of cigarette and other tobacco products."  [OK]
+  arrowstreet_ib.pdf p.19  "are classified as ‘controversial weapons’ securities by MSCI, Inc"  [OK]
+  arrowstreet_ib.pdf p.19  "landmines or their essential intended or dual-use components; biological or chemical weapons or their critical components;"  [OK]
+  arrowstreet_ib.pdf p.19  "companies that produce nuclear weapons or are involved in the production of depleted uranium weapons, ammunition and armour"  [OK]
+  arrowstreet_ib.pdf p.19  "including public companies that own 20% or more (or, for financial companies, 50% or more) of such companies"  [OK]
+  arrowstreet_ib.pdf p.19  "including companies that are owned 50% or more by such companies."  [OK]
+  arrowstreet_ib.pdf p.19  "The Funds may have incidental or unintended indirect exposure to companies that are defined as ‘tobacco’ or ‘controversial weapons’ securities"  [OK]
+  arrowstreet_ib.pdf p.19  "for example, tobacco distributors or retailers"  [OK]
+=== What are the management fees and costs of the Daintree Core Income Trust?
+tokens in/out: 4134/349
+
+The Daintree Core Income Trust’s management fees and costs are estimated at 0.55% p.a. of the Trust’s assets, comprising [1]:
+- Investment Management Fee: 0.50% p.a.
+- Expense Recovery: 0.05% p.a.
+- Indirect Costs: nil.
+
+Unusual or non-recurrent expenses may be deducted from the Trust’s assets in addition to the Expense Recovery [3].
+
+Sources:
+  daintree.pdf p.6  "Estimated to be 0.55% p.a. of the assets of the Trust, comprised of: 1.Investment Management Fee: 0.50% p.a. 2.Expense Recovery: 0.05% p.a. 3.Indirect Costs: Nil.3"  [OK]
+  daintree.pdf p.7  "PIML reserves its right to deduct these expenses from the Trust's assets as and when incurred."  [OK]
+=== What is the buy/sell spread for the Daintree Core Income Trust?
+tokens in/out: 3983/73
+
+The Daintree Core Income Trust’s buy spread is 0.00% and its sell spread is 0.05%.
+
+Sources:
+  daintree_aib.pdf p.8  "Daintree Core Income Trust Buy: 0.00% Sell: 0.05%"  [OK]
+=== What is the minimum initial investment for the Daintree Core Income Trust?
+tokens in/out: 4140/79
+
+The excerpts do not state the minimum initial investment amount for the Daintree Core Income Trust. They note that PIML may accept less than the minimum at its discretion.
+(Not found in the retrieved excerpts.)
+
+Sources:
+  daintree.pdf p.3  "PIML may, at its discretion accept amounts less than the minimum initial investment amount."  [OK]
+=== How does Daintree manage interest rate risk?
+tokens in/out: 3855/103
+
+Daintree aims to minimise interest rate risk in the Core Income Trust by limiting duration exposure [3]. It also uses duration and yield curve management, actively managing the portfolio’s maturity profile [2].
+
+Sources:
+  daintree.pdf p.4  "Daintree aims to minimise this risk by limiting duration exposure."  [OK]
+  daintree.pdf p.5  "duration and yield curve management, (actively managing the maturity profile of the portfolio)"  [OK]
+=== Who is the custodian of the Daintree trusts?
+tokens in/out: 3765/93
+
+HSBC Bank Australia Limited (ABN 48 006 434 162) is the custodian of the assets for each Daintree Trust.
+
+Sources:
+  daintree_aib.pdf p.3  "PIML has appointed HSBC Bank Australia Limited (ABN 48 006 434 162) (HSBC), as the custodian of the assets for each Trust."  [OK]
+=== When is a Daintree trust considered illiquid?
+tokens in/out: 4122/113
+
+The excerpts refer to the Corporations Act definition of illiquidity but do not provide the criteria for when a Daintree Trust is considered illiquid.
+(Not found in the retrieved excerpts.)
+
+Sources:
+  daintree_aib.pdf p.5  "if the Trust becomes illiquid (as defined under the Corporations Act)"  [OK]
