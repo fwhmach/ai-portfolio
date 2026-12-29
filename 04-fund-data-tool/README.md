@@ -48,7 +48,7 @@ question → model picks a tool + arguments → Python (pandas) calculates from 
 |------|-----------|---------|
 | `list_funds` | none | Funds, benchmarks, data period |
 | `get_returns` | fund_id, months (3/6/12/24) | Fund, benchmark, excess; ≤12m cumulative, 24m annualised |
-| `get_tracking_error` | fund_id, months (12/24) | stdev(monthly active) × √12 |
+| `get_tracking_error` | fund_id, months (3/6/12/24) | stdev(monthly active) × √12; under 12 months returns the 12-month figure with a note |
 | `compare_fees` | fund_ids, amount, years | $ per year, total, difference vs cheapest |
 
 ## Run it
