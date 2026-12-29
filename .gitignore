@@ -229,3 +229,5 @@ __marimo__/
 # Project 03
 chroma_db/
 03-fund-rag/data/
+04-fund-data-tool/data/raw/
+

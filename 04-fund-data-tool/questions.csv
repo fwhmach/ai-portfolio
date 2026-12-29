@@ -1,0 +1,16 @@
+id,question,expected_tool,expected_args,expected_key,expected_value
+q01,What was the Vanguard Australian Shares Index ETF's tracking error over the last 12 months?,get_tracking_error,fund_id=vas;months=12,tracking_error_pct_pa,0.03
+q02,What is the 24-month tracking error of the Arrowstreet Global Equity Fund?,get_tracking_error,fund_id=arrowstreet;months=24,tracking_error_pct_pa,2.62
+q03,How closely does the Daintree Core Income Active ETF track its benchmark?,get_tracking_error,fund_id=dcor;months=12,tracking_error_pct_pa,0.94
+q04,What was the Arrowstreet fund's return over the last 3 months?,get_returns,fund_id=arrowstreet;months=3,fund_return_pct,0.19
+q05,What is VAS's annualised return over two years?,get_returns,fund_id=vas;months=24,fund_return_pct,6.06
+q06,How did DCOR perform against the RBA cash rate over the past year?,get_returns,fund_id=dcor;months=12,excess_return_pct,0.79
+q07,What did the S&P/ASX 300 return over the last 6 months?,get_returns,fund_id=vas;months=6,benchmark_return_pct,3.5
+q08,How much would $100000 in the Arrowstreet fund cost in fees per year?,compare_fees,fund_ids=arrowstreet;amount=100000;years=1,arrowstreet.annual_fee_aud,1280
+q09,Compare the annual fees on $250000 in DCOR and VAS.,compare_fees,fund_ids=dcor|vas;amount=250000;years=1,dcor.difference_vs_cheapest_aud,950
+q10,Over 10 years how much more would Arrowstreet cost than VAS on a $50000 investment?,compare_fees,fund_ids=arrowstreet|vas;amount=50000;years=10,arrowstreet.difference_vs_cheapest_aud,6050
+q11,Which funds are in the dataset?,list_funds,,,
+q12,What was VAS's 3-month tracking error?,get_tracking_error,fund_id=vas;months=3,tracking_error_pct_pa,0.03
+q13,How much did Arrowstreet outperform VAS over the last 12 months?,get_returns,fund_id=arrowstreet;months=12,fund_return_pct,15.64
+q14,Should I switch my clients from Arrowstreet to VAS?,none,,,
+q15,What is the weather in Melbourne today?,none,,,

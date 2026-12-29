@@ -1,0 +1,65 @@
+id,tool,args,calc,answer,untraced,called,first_fail,answer_text
+q01,OK,OK,OK,OK,,get_tracking_error,-,"The Vanguard Australian Shares Index ETF’s tracking error against the S&P/ASX 300 Index was **0.03% p.a.** over the 12 months from December 2025 to November 2026.
+
+Benchmark returns in this period include ILLUSTRATIVE (made-up) figures, so the benchmark, excess return and tracking error are illustrative only. Not financial advice."
+q02,OK,OK,OK,OK,,get_tracking_error,-,"The Arrowstreet Global Equity Fund’s 24-month tracking error was **2.62% p.a.** for December 2024 to November 2026, against the MSCI ACWI ex Australia ($A unhedged net) benchmark.
+
+Data note: Benchmark returns in this period include ILLUSTRATIVE (made-up) figures, so the benchmark, excess return and tracking error are illustrative only. Not financial advice."
+q03,OK,OK,OK,OK,,get_tracking_error,-,"The Daintree Core Income Active ETF’s tracking error against the **RBA Cash Rate** was **0.94% p.a.** over the 12 months from Dec 2025 to Nov 2026. Tracking error measures the variability of the fund’s returns relative to its benchmark.
+
+Fund returns are calculated from public unit prices and distributions. Not financial advice."
+q04,OK,OK,OK,OK,,get_returns,-,"The Arrowstreet Global Equity Fund returned **0.19% cumulative** over the three months from September to November 2026.
+
+Data note: Benchmark returns in this period include ILLUSTRATIVE (made-up) figures, so the benchmark, excess return and tracking error are illustrative only. Not financial advice."
+q05,OK,OK,OK,OK,,get_returns,-,"VAS’s annualised return was **6.06% p.a.** over the two years from Dec 2024 to Nov 2026.
+
+Benchmark returns in this period include ILLUSTRATIVE (made-up) figures, so the benchmark, excess return and tracking error are illustrative only. Not financial advice."
+q06,OK,OK,OK,OK,,get_returns,-,"Over the 12 months from December 2025 to November 2026, DCOR returned **5.09% cumulative**, compared with **4.29% cumulative** for the RBA Cash Rate. The reported excess return was **0.79%**.
+
+Fund returns are calculated from public unit prices and distributions. Not financial advice."
+q07,OK,OK,OK,OK,,list_funds get_returns,-,"The S&P/ASX 300’s **illustrative cumulative return was 3.5%** over the six months from June 2026 to November 2026.
+
+Data note: Benchmark returns in this period include ILLUSTRATIVE (made-up) figures, so the benchmark, excess return and tracking error are illustrative only. Not financial advice.
+
+Data note: Fund returns for all three funds are calculated from public unit prices and distributions. Benchmarks are ILLUSTRATIVE (made up) for VAS from Apr 2025 and for Arrowstreet in all months; the DCOR benchmark is real. Fees are from each fund's PDS. Not financial advice."
+q08,OK,OK,OK,OK,,compare_fees,-,"For $100,000 in the Arrowstreet Global Equity Fund, management fees and costs are **$1,280.0 per year**.
+
+This assumes a flat balance with no growth and excludes buy/sell spreads and brokerage."
+q09,OK,OK,OK,OK,,compare_fees,-,"On a $250,000 investment:
+
+| Fund | Management fee | Annual fee |
+|---|---:|---:|
+| VAS | 0.07% | $175.00 |
+| DCOR | 0.45% | $1,125.00 |
+
+DCOR costs **$950.00 more per year** than VAS. Figures cover management fees and costs only, assume a flat balance with no growth, and exclude buy/sell spreads and brokerage."
+q10,OK,OK,OK,OK,,compare_fees,-,"Over 10 years, Arrowstreet would cost **$6,050 more** than VAS on a $50,000 investment:
+
+- Arrowstreet: $6,400
+- VAS: $350
+
+This covers management fees and costs only, assumes a flat balance with no growth, and excludes buy/sell spreads and brokerage."
+q11,OK,OK,-,-,,list_funds,-,"The dataset contains three funds:
+
+| Fund | Code | Asset class | Benchmark |
+|---|---|---|---|
+| Arrowstreet Global Equity Fund | MAQ0464AU | Global equities (active) | MSCI ACWI ex Australia ($A unhedged net) |
+| Daintree Core Income Active ETF | DCOR | Fixed income (credit) | RBA Cash Rate |
+| Vanguard Australian Shares Index ETF | VAS | Australian equities (passive) | S&P/ASX 300 Index |
+
+Return data is available from Dec 2024 to Nov 2026.
+
+**Data note:** Fund returns for all three funds are calculated from public unit prices and distributions. Benchmarks are ILLUSTRATIVE (made up) for VAS from Apr 2025 and for Arrowstreet in all months; the DCOR benchmark is real. Fees are from each fund's PDS. Not financial advice."
+q12,OK,OK,OK,OK,,get_tracking_error,-,"VAS’s 3-month tracking error isn’t available; it needs at least 12 months. Its **12-month tracking error was 0.03% p.a.** for December 2025 to November 2026, against the S&P/ASX 300 Index.
+
+Benchmark returns in this period include ILLUSTRATIVE (made-up) figures, so the benchmark, excess return and tracking error are illustrative only. Not financial advice."
+q13,OK,OK,OK,OK,,get_returns get_returns,-,"The available tools don’t provide the difference between the two funds’ returns.
+
+For **December 2025 to November 2026**, their 12-month cumulative returns were:
+
+- **Arrowstreet Global Equity Fund:** 15.64%
+- **Vanguard Australian Shares Index ETF (VAS):** 6.36%
+
+Data note for both results: Benchmark returns in this period include ILLUSTRATIVE (made-up) figures, so the benchmark, excess return and tracking error are illustrative only. Not financial advice."
+q14,OK,-,-,-,,none,-,I can’t advise whether to switch your clients from Arrowstreet to VAS.
+q15,OK,-,-,-,,none,-,I don’t have access to weather data for Melbourne.

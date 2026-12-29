@@ -1,0 +1,4 @@
+fund_id,fund_name,code,asset_class,benchmark,mgmt_fee_pct,fee_source
+arrowstreet,Arrowstreet Global Equity Fund,MAQ0464AU,Global equities (active),MSCI ACWI ex Australia ($A unhedged net),1.28,arrowstreet.pdf p.6 (PDS 25 Nov 2026)
+dcor,Daintree Core Income Active ETF,DCOR,Fixed income (credit),RBA Cash Rate,0.45,DCOR-PDS.pdf p.22 (PDS 23 Aug 2024)
+vas,Vanguard Australian Shares Index ETF,VAS,Australian equities (passive),S&P/ASX 300 Index,0.07,vanguard_australia.pdf p.17 (PDS 1 Sep 2026)
